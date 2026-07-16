@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+
+# Runtime artifacts; checkpoint files can be several hundred MB.
+checkpoints/*.pt
+data/chest_xrays/*
+!data/chest_xrays/.gitkeep
